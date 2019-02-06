@@ -7,8 +7,8 @@ For the Google home page modified the header nav-bar to have the default profile
 and for the recent viewed tabs under the google search bar added a div and positioned it with relative and made the top as 30vh for the vertical alignment and used the chrome tabs images to align them in the div
 
 style.css contains all the styles used for the google home page 
-https://github.com/konakallaANUSHA/assignment1/blob/master/documentation/google%20home%20code.png
-https://github.com/konakallaANUSHA/assignment1/blob/master/documentation/google%20home%20op.png
+![google home code](https://github.com/konakallaANUSHA/assignment1/blob/master/documentation/google%20home%20code.png)
+![google home op](https://github.com/konakallaANUSHA/assignment1/blob/master/documentation/google%20home%20code.png)
 
 ## tic-tac-toe
 
@@ -18,5 +18,5 @@ git repo URL for both the assignments:
 
 https://github.com/konakallaANUSHA/assignment1.git
 
-https://github.com/konakallaANUSHA/assignment1/blob/master/documentation/tic%20tac%20toe%20code.png
-https://github.com/konakallaANUSHA/assignment1/blob/master/documentation/tic%20tac%20toe%20op.png
+![tic tac toe code](https://github.com/konakallaANUSHA/assignment1/blob/master/documentation/tic%20tac%20toe%20code.png)
+![tic tac toe op](https://github.com/konakallaANUSHA/assignment1/blob/master/documentation/tic%20tac%20toe%20op.png)
