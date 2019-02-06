@@ -8,7 +8,7 @@ and for the recent viewed tabs under the google search bar added a div and posit
 
 style.css contains all the styles used for the google home page 
 ![google home code](https://github.com/konakallaANUSHA/assignment1/blob/master/documentation/google%20home%20code.png)
-![google home op](https://github.com/konakallaANUSHA/assignment1/blob/master/documentation/google%20home%20code.png)
+![op](https://github.com/konakallaANUSHA/assignment1/blob/master/documentation/google%20home%20op.png)
 
 ## tic-tac-toe
 
