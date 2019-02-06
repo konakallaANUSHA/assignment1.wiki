@@ -8,6 +8,7 @@ and for the recent viewed tabs under the google search bar added a div and posit
 
 style.css contains all the styles used for the google home page 
 https://github.com/konakallaANUSHA/assignment1/blob/master/documentation/google%20home%20code.png
+https://github.com/konakallaANUSHA/assignment1/blob/master/documentation/google%20home%20op.png
 
 ## tic-tac-toe
 
@@ -16,3 +17,6 @@ For the tic-tac-toe assignment I have added the table with the inline styling wi
 git repo URL for both the assignments:
 
 https://github.com/konakallaANUSHA/assignment1.git
+
+https://github.com/konakallaANUSHA/assignment1/blob/master/documentation/tic%20tac%20toe%20code.png
+https://github.com/konakallaANUSHA/assignment1/blob/master/documentation/tic%20tac%20toe%20op.png
