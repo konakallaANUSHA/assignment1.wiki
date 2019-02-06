@@ -7,6 +7,7 @@ For the Google home page modified the header nav-bar to have the default profile
 and for the recent viewed tabs under the google search bar added a div and positioned it with relative and made the top as 30vh for the vertical alignment and used the chrome tabs images to align them in the div
 
 style.css contains all the styles used for the google home page 
+https://github.com/konakallaANUSHA/assignment1/blob/master/documentation/google%20home%20code.png
 
 ## tic-tac-toe
 
